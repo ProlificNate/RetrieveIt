@@ -27,6 +27,7 @@ CREATE TABLE IF NOT EXISTS public.users (
   email         TEXT UNIQUE NOT NULL,
   full_name     TEXT,
   avatar_url    TEXT,
+  push_token    TEXT,
   role          TEXT NOT NULL DEFAULT 'user'
                   CHECK (role IN ('user', 'admin')),
   is_suspended  BOOLEAN NOT NULL DEFAULT FALSE,
