@@ -1,0 +1,30 @@
+{
+  "scheme": "retrieveit",
+  "android": {
+    "package": "com.prolific_nate.mobile"
+  },
+  "ios": {
+    "infoPlist": {
+      "NSCameraUsageDescription": "RetrieveIt needs camera access to photograph your item so others can identify it.",
+      "NSPhotoLibraryUsageDescription": "RetrieveIt needs photo library access to attach an image to your item report."
+    }
+  },
+  "extra": {
+    "eas": {
+      "projectId": "ab2afaa7-ae75-4d95-b1b0-007e623978ac"
+    }
+  },
+  "plugins": [
+    "expo-font",
+    "expo-router",
+    "expo-secure-store",
+    "expo-web-browser",
+    [
+      "expo-image-picker",
+      {
+        "photosPermission": "RetrieveIt needs photo library access to attach an image to your item report.",
+        "cameraPermission": "RetrieveIt needs camera access to photograph your item so others can identify it."
+      }
+    ]
+  ]
+}
